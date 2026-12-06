@@ -1,4 +1,4 @@
-#### **Game Theory Coursework**
+## **Game Theory Coursework**
 
 Code for equation solving and graph plotting for MATH70141 *Introduction to Game Theory*
 
